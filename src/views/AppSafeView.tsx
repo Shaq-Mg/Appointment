@@ -3,7 +3,7 @@ import * as React from 'react';
 import { TextStyle, View, StyleSheet, StatusBar } from 'react-native';
 import { SafeAreaView } from 'react-native-safe-area-context';
 import { AppColors } from '../styles/colors';
-import { IS_ANDROID } from '../constants/constants';
+import { IS_ANDROID } from '../constants/platforms';
 
 interface AppSafeViewProps {
     children: React.ReactNode
