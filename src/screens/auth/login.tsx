@@ -13,7 +13,7 @@ import AppButton from '../../components/buttons/app-button';
 import NavigationButton from '../../components/buttons/nav-button';
 
 
-const SignInScreen = () => {
+const Login = () => {
 
     type AuthNavigationProp = NativeStackNavigationProp<AuthStackParams>;
 
@@ -36,7 +36,7 @@ const SignInScreen = () => {
     );
 };
 
-export default SignInScreen;
+export default Login;
 
 const styles = StyleSheet.create({
     container: {
