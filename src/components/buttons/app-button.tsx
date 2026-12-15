@@ -49,7 +49,7 @@ const styles = StyleSheet.create({
     height: vs(40),
     justifyContent: "center",
     alignItems: "center",
-    borderRadius: s(20),
+    borderRadius: s(8),
     alignSelf: "center",
     marginTop: vs(12),
   },
